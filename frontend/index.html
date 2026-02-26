@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI SEO Blog Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1> AI SEO Blog Agent</h1>
+
+    <p class="subtitle">
+        Your personal AI writing assistant that finds powerful blog ideas,
+        writes SEO-optimized content, and helps you publish faster.
+        Start and write your first blog in minutes.
+    </p>
+
+    <div class="action-buttons">
+        <button id="trendingBtn" class="primary">🔥 Get Trending Topics</button>
+        <button id="customBtn" class="secondary">✍️ Give Your Topic</button>
+    </div>
+
+    <!-- Trending Section -->
+    <div id="trendingSection" class="hidden">
+        <input type="text" id="broadTopic" placeholder="Enter a broad keyword (e.g., AI)">
+        <button id="fetchBtn" class="primary small">Find Topics</button>
+        <div id="topicsContainer" class="topics"></div>
+    </div>
+
+    <!-- Final Topic Section -->
+    <div id="finalSection" class="hidden">
+        <input type="text" id="finalTopic" placeholder="Enter your blog topic...">
+        <button id="generateBtn" class="generate">✨ Generate Blog</button>
+    </div>
+
+    <div id="statusBox" class="status"></div>
+
+    <section id="editorSection" class="hidden editor">
+        <div id="blogOutput" class="blog-display"></div>
+        <input type="text" id="feedbackInput" placeholder="Suggest improvements...">
+        <button id="reviseBtn">🔄 Apply Changes</button>
+        <button id="publishBtn" class="publish"> Publish Blog</button>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
