@@ -23,7 +23,7 @@ This application generates fully structured, SEO-optimized blog posts using:
   - Avoids long title-based keywords  
 
 - Structured Blog Generation  
-  - Proper Markdown hierarchy (#, ##, ###)  
+  - Proper Markdown hierarchy
   - Meta Title + Meta Description included  
   - SEO-optimized content  
   - Clean formatting for WordPress / CMS  
