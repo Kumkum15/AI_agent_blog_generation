@@ -8,7 +8,7 @@ An AI-powered SEO blog generation system built with FastAPI and OpenAI.
 This application generates fully structured, SEO-optimized blog posts using:
 
 - Intelligent keyword planning (short, high-intent primary keywords)
-- Proper heading hierarchy (#, ##, ###)
+- Proper heading hierarchy
 - Clean markdown formatting for CMS copy-paste
 - Professional tone enforcement
 - Structured revision system (Claude-style rewriting)
